@@ -1,4 +1,4 @@
-# sf-demonstrator — Project Spec
+# site-exhibits — Project Spec
 
 ## One-liner
 A Python CLI that takes a San Francisco address (or block/lot) and auto-generates the standard set of "demonstrative" exhibits used in SF Planning Discretionary Review (DR) packets — a Parcel Map and a Zoning Map (Sanborn Map as a stretch goal) — each with the subject property highlighted and labeled with a callout box + arrow. Output is a print-ready multi-page PDF (8.5×11 exhibits).
@@ -42,7 +42,7 @@ Pick whichever is less painful for spatial bbox queries; ArcGIS `query` with an 
 
 ## CLI
 ```
-python -m sf_demonstrator.cli \
+python -m site_exhibits.cli \
   --address "2640 Steiner St" \
   [--dr-address "2385 Broadway"] \   # optional second (green) highlight
   --output exhibits.pdf

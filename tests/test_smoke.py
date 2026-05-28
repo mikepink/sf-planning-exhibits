@@ -7,7 +7,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from sf_demonstrator import exhibits, geocode
+from site_exhibits import exhibits, geocode
 
 
 def test_geocode_fixture():

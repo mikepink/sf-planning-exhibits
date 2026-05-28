@@ -571,39 +571,6 @@ wheels = [
 ]
 
 [[package]]
-name = "sf-demonstrator"
-version = "0.1.0"
-source = { editable = "." }
-dependencies = [
-    { name = "click" },
-    { name = "geopandas" },
-    { name = "matplotlib" },
-    { name = "pymupdf" },
-    { name = "pyproj" },
-    { name = "requests" },
-    { name = "shapely" },
-]
-
-[package.dev-dependencies]
-dev = [
-    { name = "pytest" },
-]
-
-[package.metadata]
-requires-dist = [
-    { name = "click", specifier = ">=8.1" },
-    { name = "geopandas", specifier = ">=1.0" },
-    { name = "matplotlib", specifier = ">=3.8" },
-    { name = "pymupdf", specifier = ">=1.24" },
-    { name = "pyproj", specifier = ">=3.6" },
-    { name = "requests", specifier = ">=2.32" },
-    { name = "shapely", specifier = ">=2.0" },
-]
-
-[package.metadata.requires-dev]
-dev = [{ name = "pytest", specifier = ">=9.0.3" }]
-
-[[package]]
 name = "shapely"
 version = "2.1.2"
 source = { registry = "https://pypi.org/simple" }
@@ -637,6 +604,39 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/a0/8e/605c76808d73503c9333af8f6cbe7e1354d2d238bda5f88eea36bfe0f42a/shapely-2.1.2-cp313-cp313t-win32.whl", hash = "sha256:c8876673449f3401f278c86eb33224c5764582f72b653a415d0e6672fde887bf", size = 1559178, upload-time = "2025-09-24T13:51:10.73Z" },
     { url = "https://files.pythonhosted.org/packages/36/f7/d317eb232352a1f1444d11002d477e54514a4a6045536d49d0c59783c0da/shapely-2.1.2-cp313-cp313t-win_amd64.whl", hash = "sha256:4a44bc62a10d84c11a7a3d7c1c4fe857f7477c3506e24c9062da0db0ae0c449c", size = 1739756, upload-time = "2025-09-24T13:51:12.105Z" },
 ]
+
+[[package]]
+name = "site-exhibits"
+version = "0.1.0"
+source = { editable = "." }
+dependencies = [
+    { name = "click" },
+    { name = "geopandas" },
+    { name = "matplotlib" },
+    { name = "pymupdf" },
+    { name = "pyproj" },
+    { name = "requests" },
+    { name = "shapely" },
+]
+
+[package.dev-dependencies]
+dev = [
+    { name = "pytest" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "click", specifier = ">=8.1" },
+    { name = "geopandas", specifier = ">=1.0" },
+    { name = "matplotlib", specifier = ">=3.8" },
+    { name = "pymupdf", specifier = ">=1.24" },
+    { name = "pyproj", specifier = ">=3.6" },
+    { name = "requests", specifier = ">=2.32" },
+    { name = "shapely", specifier = ">=2.0" },
+]
+
+[package.metadata.requires-dev]
+dev = [{ name = "pytest", specifier = ">=9.0.3" }]
 
 [[package]]
 name = "six"

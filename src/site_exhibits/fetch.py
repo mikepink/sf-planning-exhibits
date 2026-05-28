@@ -12,7 +12,7 @@ from shapely.geometry import Polygon, box
 
 from . import config
 
-_USER_AGENT = "sf-demonstrator/0.1 (hackathon)"
+_USER_AGENT = "site-exhibits/0.1 (hackathon)"
 
 
 def _socrata_geojson(resource: str, where: str, *, select: Optional[str] = None) -> gpd.GeoDataFrame:

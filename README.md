@@ -1,4 +1,4 @@
-# sf-demonstrator
+# site-exhibits
 
 Generate the standard "demonstrative" exhibits for SF Planning Discretionary
 Review packets — a Parcel Map and a Zoning Map with the subject property
@@ -12,13 +12,13 @@ Pulls parcel and zoning polygons from DataSF (Socrata):
 
 ```bash
 uv sync
-uv run sf-demonstrator --address "2302 Steiner St" --output exhibits.pdf
+uv run site-exhibits --address "2302 Steiner St" --output exhibits.pdf
 ```
 
 Optional second highlight (DR requestor parcel, drawn in green):
 
 ```bash
-uv run sf-demonstrator \
+uv run site-exhibits \
   --address "2302 Steiner St" \
   --dr-address "2358 Steiner St" \
   --output exhibits.pdf
@@ -27,7 +27,7 @@ uv run sf-demonstrator \
 Bypass geocoding when you already know the parcel:
 
 ```bash
-uv run sf-demonstrator --blklot 0611018 --output exhibits.pdf
+uv run site-exhibits --blklot 0611018 --output exhibits.pdf
 ```
 
 ## Notes
